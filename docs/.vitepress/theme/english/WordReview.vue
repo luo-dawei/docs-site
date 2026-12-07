@@ -125,6 +125,7 @@ onUnmounted(() => window.removeEventListener('keydown', onKey))
       </div>
       <div class="keys">空格 翻面 · 1 / 2 / 3 评分 · P 朗读 · S 慢速</div>
 
+      <a class="rules-link" href="/english/syllables">不会拆、不知道重读在哪？看「拆音节与重读」→</a>
     </template>
 
     <div v-else class="empty">
