@@ -94,6 +94,7 @@ export default defineConfig({
             { text: "使用说明", link: "/english/" },
             { text: "每日复习", link: "/english/review" },
             { text: "词表", link: "/english/words" },
+            { text: "词根家族", link: "/english/roots" },
             { text: "字母与组合读音", link: "/english/phonics" },
             { text: "拆音节与重读", link: "/english/syllables" },
           ],
