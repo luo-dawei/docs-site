@@ -19,6 +19,7 @@ export default defineConfig({
       { text: "桌面开发", link: "/desktop/electron" },
       { text: "业务梳理", link: "/business/overview" },
       { text: "工作流", link: "/workflow/standards" },
+      { text: "英语", link: "/english/review" },
     ],
 
     sidebar: {
@@ -83,6 +84,16 @@ export default defineConfig({
             { text: "代码规范", link: "/workflow/standards" },
             { text: "编辑器快捷键", link: "/workflow/shortcuts" },
             { text: "发测试流程", link: "/workflow/deploy-test" },
+          ],
+        },
+      ],
+      "/english/": [
+        {
+          text: "英语",
+          items: [
+            { text: "使用说明", link: "/english/" },
+            { text: "每日复习", link: "/english/review" },
+            { text: "词表", link: "/english/words" },
           ],
         },
       ],

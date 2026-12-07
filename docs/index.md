@@ -38,4 +38,8 @@ features:
     title: 工作流
     details: 代码规范、编辑器快捷键、发测试流程
     link: /workflow/standards
+  - icon: 🔤
+    title: 英语
+    details: 背单词：翻卡片、听发音、按遗忘曲线复习
+    link: /english/review
 ---
